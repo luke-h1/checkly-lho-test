@@ -11,7 +11,7 @@ const config = defineConfig({
   projectName: "Advanced Example Project",
   logicalId: "advanced-example-project",
   checks: {
-    frequency: 30,
+    frequency: 360, // every 6 hours
     locations: ["us-east-1", "eu-west-1"],
     tags: ["lho-web"],
     runtimeId: "2024.09",
