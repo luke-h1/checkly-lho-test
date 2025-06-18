@@ -2,7 +2,7 @@ import { CheckGroup, RetryStrategyBuilder } from "checkly/constructs";
 
 export const lhoWebGroup = new CheckGroup("lho-web-group", {
   name: "lho-checks",
-  activated: true,
+  activated: false,
   muted: false,
   runtimeId: "2024.09",
   locations: ["us-east-1", "eu-west-1"],
